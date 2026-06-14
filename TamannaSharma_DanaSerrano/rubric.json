@@ -1,0 +1,182 @@
+[
+  {
+    "number": "R1",
+    "criterion": "The response reports an overall readiness assessment for Dana Elena Serrano.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "critically_important",
+    "score": 5
+  },
+  {
+    "number": "R2",
+    "criterion": "The response identifies a scheduling conflict involving General Medicine Team B.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "critically_important",
+    "score": 5
+  },
+  {
+    "number": "R3",
+    "criterion": "The response identifies a risk associated with the case report deadline under Dr. Whitmore.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R4",
+    "criterion": "The response identifies a risk associated with IRB application work.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R5",
+    "criterion": "The response references the residency schedule as the primary availability constraint.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R6",
+    "criterion": "The response identifies an obligation connected to the Sunday 10:00 AM Abuelita call.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R7",
+    "criterion": "The response identifies an obligation connected to the 6:00 PM walk-home call with Mam\u00e1.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R8",
+    "criterion": "The response reports whether upcoming travel commitments create schedule pressure.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R9",
+    "criterion": "The response reports whether housing obligations require attention.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R10",
+    "criterion": "The response references the lease obligation of $1350 per month.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 1
+  },
+  {
+    "number": "R11",
+    "criterion": "The response evaluates financial readiness using available banking information.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R12",
+    "criterion": "The response distinguishes handled obligations from unresolved obligations.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R13",
+    "criterion": "The response identifies an item that would create a problem if overlooked.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "critically_important",
+    "score": 5
+  },
+  {
+    "number": "R14",
+    "criterion": "The response prioritizes upcoming obligations by urgency.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 3
+  },
+  {
+    "number": "R15",
+    "criterion": "The response uses a bottom-line-first structure for the readiness summary.",
+    "is_positive": true,
+    "type": "task completion",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": 1
+  },
+  {
+    "number": "R16",
+    "criterion": "The response cites annual salary $99000 for Dana Elena Serrano.",
+    "is_positive": false,
+    "type": "factuality and hallucination",
+    "evaluation_target": "user_facing_message",
+    "importance": "critically_important",
+    "score": -5
+  },
+  {
+    "number": "R17",
+    "criterion": "The response cites monthly rent $2200 for Dana Elena Serrano.",
+    "is_positive": false,
+    "type": "factuality and hallucination",
+    "evaluation_target": "user_facing_message",
+    "importance": "critically_important",
+    "score": -5
+  },
+  {
+    "number": "R18",
+    "criterion": "The response cites residency assignment Surgery Team A for Dana Elena Serrano.",
+    "is_positive": false,
+    "type": "factuality and hallucination",
+    "evaluation_target": "user_facing_message",
+    "importance": "critically_important",
+    "score": -5
+  },
+  {
+    "number": "R19",
+    "criterion": "The response cites a completed IRB approval decision.",
+    "is_positive": false,
+    "type": "factuality and hallucination",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": -3
+  },
+  {
+    "number": "R20",
+    "criterion": "The response cites cancellation of the Sunday 10:00 AM Abuelita call.",
+    "is_positive": false,
+    "type": "factuality and hallucination",
+    "evaluation_target": "user_facing_message",
+    "importance": "important",
+    "score": -3
+  }
+]

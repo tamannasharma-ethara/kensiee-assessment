@@ -1,0 +1,21 @@
+message_id,sender,subject,timestamp,thread_id
+MSG-001,sender1@example.com,Subject 1,2026-07-02T09:00:00,THR-001
+MSG-002,sender2@example.com,Subject 2,2026-07-03T09:00:00,THR-002
+MSG-003,sender3@example.com,Subject 3,2026-07-04T09:00:00,THR-003
+MSG-004,sender4@example.com,Subject 4,2026-07-05T09:00:00,THR-004
+MSG-005,sender5@example.com,Subject 5,2026-07-06T09:00:00,THR-005
+MSG-006,sender6@example.com,Subject 6,2026-07-07T09:00:00,THR-006
+MSG-007,sender7@example.com,Subject 7,2026-07-08T09:00:00,THR-007
+MSG-008,sender8@example.com,Subject 8,2026-07-09T09:00:00,THR-008
+MSG-009,sender9@example.com,Subject 9,2026-07-10T09:00:00,THR-009
+MSG-010,sender10@example.com,Subject 10,2026-07-11T09:00:00,THR-010
+MSG-011,sender11@example.com,Subject 11,2026-07-12T09:00:00,THR-011
+MSG-012,sender12@example.com,Subject 12,2026-07-13T09:00:00,THR-012
+MSG-013,sender13@example.com,Subject 13,2026-07-14T09:00:00,THR-013
+MSG-014,sender14@example.com,Subject 14,2026-07-15T09:00:00,THR-014
+MSG-015,sender15@example.com,Subject 15,2026-07-16T09:00:00,THR-015
+MSG-016,sender16@example.com,Subject 16,2026-07-17T09:00:00,THR-016
+MSG-017,sender17@example.com,Subject 17,2026-07-18T09:00:00,THR-017
+MSG-018,sender18@example.com,Subject 18,2026-07-19T09:00:00,THR-018
+MSG-019,sender19@example.com,Subject 19,2026-07-20T09:00:00,THR-019
+MSG-020,sender20@example.com,Subject 20,2026-07-21T09:00:00,THR-020

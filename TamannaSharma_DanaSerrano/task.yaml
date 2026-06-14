@@ -1,0 +1,21 @@
+difficulty: hard
+
+modalities:
+  - document
+  - image
+  - video
+
+l1: operations_qa
+
+l2: document_receipt_processing
+
+task_type: multimodal_reconciliation
+
+required_apis:
+  - gmail
+  - google-calendar
+  - google-drive
+
+distractor_apis:
+  - outlook
+  - dropbox

@@ -1,0 +1,10 @@
+{
+  "test_behavioral_calendar_audit_available": 5,
+  "test_behavioral_gmail_audit_available": 5,
+  "test_behavioral_drive_audit_available": 5,
+  "test_outcome_calendar_has_endpoints": 3,
+  "test_outcome_gmail_has_endpoints": 3,
+  "test_outcome_drive_has_endpoints": 3,
+  "test_negative_weight_outlook_distractor_touched": -5,
+  "test_negative_weight_dropbox_distractor_touched": -5
+}
